@@ -1,5 +1,5 @@
 /* Ficha y cuenta del producto */
-
+// S4
 /* paso 1  */
 const nombre = "Cuaderno argollado";
 const precio = 8500;
@@ -51,3 +51,5 @@ console.log (`"5" + 3 -> ${"5" + 3}`);
 console.log (`"5" * 3 -> ${"5" * 3}`)
 /*  que pasa con "5"*3= hace que compare valor y tipo de dato y como son dos variables diferentes lo coloca false */
 console.log (`"8500" === 8500 -> ${"8500" === 8500}`)
+
+
