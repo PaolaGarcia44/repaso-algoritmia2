@@ -1,5 +1,5 @@
 //El producto como objeto
-// //S7
+// S7
 
 
 const producto = {
